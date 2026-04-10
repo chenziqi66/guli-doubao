@@ -1,0 +1,31 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Uploads
+uploads/pdfs/*.pdf
+uploads/pdfs/*.html
+!uploads/pdfs/index.html
+
+# Logs
+*.log
+error_log
+access_log
+
+# Docker volumes
+docker-data/
+mysql-data/
+
+# Environment
+.env
+.env.local
+
+# TCPDF and PHPMailer (user should download separately)
+lib/tcpdf/
+lib/phpmailer/
